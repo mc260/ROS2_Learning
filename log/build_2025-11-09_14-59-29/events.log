@@ -1,0 +1,349 @@
+[0.000000] (-) TimerEvent: {}
+[0.001346] (-) JobUnselected: {'identifier': 'my_first_C++package'}
+[0.001403] (-) JobUnselected: {'identifier': 'my_first_package'}
+[0.001453] (image_transfer) JobQueued: {'identifier': 'image_transfer', 'dependencies': OrderedDict()}
+[0.001503] (image_transfer) JobStarted: {'identifier': 'image_transfer'}
+[0.031912] (image_transfer) JobProgress: {'identifier': 'image_transfer', 'progress': 'cmake'}
+[0.032022] (image_transfer) Command: {'cmd': ['/usr/bin/cmake', '/home/ximeng/ros2_ws/src/image_transfer', '-DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/image_transfer'], 'cwd': '/home/ximeng/ros2_ws/build/image_transfer', 'env': OrderedDict([('TERM_SESSION_ID', '67b4201b-4558-4678-8bd0-75373f7515fa'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ximeng'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ximeng'), ('DESKTOP_SESSION', 'ubuntu'), ('TERMINAL_EMULATOR', 'JetBrains-JediTerm'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1029'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1326'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16016'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ximeng/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ximeng'), ('JOURNAL_STREAM', '8:21966'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ximeng'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ximeng-virtual-machine:@/tmp/.ICE-unix/1326,unix/ximeng-virtual-machine:/tmp/.ICE-unix/1326'), ('INVOCATION_ID', 'cddb32b3c36241ac96a02ef5f3e0b027'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.1FA7F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('FIG_TERM', '1'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ximeng/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ximeng/ros2_ws/build/image_transfer'), ('PROCESS_LAUNCHED_BY_CW', '1'), ('INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PROCESS_LAUNCHED_BY_Q', '1'), ('CMAKE_PREFIX_PATH', '/home/ximeng/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[0.099339] (-) TimerEvent: {}
+[0.130780] (image_transfer) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200325] (-) TimerEvent: {}
+[0.301091] (-) TimerEvent: {}
+[0.405327] (-) TimerEvent: {}
+[0.493866] (image_transfer) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.505512] (-) TimerEvent: {}
+[0.564458] (image_transfer) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.571591] (image_transfer) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.590234] (image_transfer) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.605900] (-) TimerEvent: {}
+[0.613927] (image_transfer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.647407] (image_transfer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.706492] (-) TimerEvent: {}
+[0.718984] (image_transfer) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.720058] (image_transfer) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.807255] (-) TimerEvent: {}
+[0.910336] (-) TimerEvent: {}
+[0.966225] (image_transfer) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.010601] (-) TimerEvent: {}
+[1.042756] (image_transfer) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.088674] (image_transfer) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[1.105383] (image_transfer) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[1.111381] (-) TimerEvent: {}
+[1.121546] (image_transfer) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.212246] (-) TimerEvent: {}
+[1.313412] (-) TimerEvent: {}
+[1.362667] (image_transfer) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.363073] (image_transfer) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.363251] (image_transfer) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.379275] (image_transfer) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.413623] (-) TimerEvent: {}
+[1.420088] (image_transfer) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.422103] (image_transfer) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.427836] (image_transfer) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.434437] (image_transfer) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.511542] (image_transfer) StdoutLine: {'line': b'-- Generating done\n'}
+[1.515307] (-) TimerEvent: {}
+[1.543406] (image_transfer) StdoutLine: {'line': b'-- Build files have been written to: /home/ximeng/ros2_ws/build/image_transfer\n'}
+[1.582344] (image_transfer) CommandEnded: {'returncode': 0}
+[1.583617] (image_transfer) JobProgress: {'identifier': 'image_transfer', 'progress': 'build'}
+[1.589601] (image_transfer) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ximeng/ros2_ws/build/image_transfer', '--', '-j2', '-l2'], 'cwd': '/home/ximeng/ros2_ws/build/image_transfer', 'env': OrderedDict([('TERM_SESSION_ID', '67b4201b-4558-4678-8bd0-75373f7515fa'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ximeng'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ximeng'), ('DESKTOP_SESSION', 'ubuntu'), ('TERMINAL_EMULATOR', 'JetBrains-JediTerm'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1029'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1326'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16016'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ximeng/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ximeng'), ('JOURNAL_STREAM', '8:21966'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ximeng'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ximeng-virtual-machine:@/tmp/.ICE-unix/1326,unix/ximeng-virtual-machine:/tmp/.ICE-unix/1326'), ('INVOCATION_ID', 'cddb32b3c36241ac96a02ef5f3e0b027'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.1FA7F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('FIG_TERM', '1'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ximeng/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ximeng/ros2_ws/build/image_transfer'), ('PROCESS_LAUNCHED_BY_CW', '1'), ('INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PROCESS_LAUNCHED_BY_Q', '1'), ('CMAKE_PREFIX_PATH', '/home/ximeng/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[1.616292] (-) TimerEvent: {}
+[1.718001] (-) TimerEvent: {}
+[1.772745] (image_transfer) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/image_publisher.dir/src/image_publisher.cpp.o\x1b[0m\n'}
+[1.820540] (-) TimerEvent: {}
+[1.922925] (-) TimerEvent: {}
+[2.025414] (-) TimerEvent: {}
+[2.126036] (-) TimerEvent: {}
+[2.228326] (-) TimerEvent: {}
+[2.330269] (-) TimerEvent: {}
+[2.431503] (-) TimerEvent: {}
+[2.533350] (-) TimerEvent: {}
+[2.634520] (-) TimerEvent: {}
+[2.737378] (-) TimerEvent: {}
+[2.838321] (-) TimerEvent: {}
+[2.941577] (-) TimerEvent: {}
+[3.044472] (-) TimerEvent: {}
+[3.148763] (-) TimerEvent: {}
+[3.249887] (-) TimerEvent: {}
+[3.353179] (-) TimerEvent: {}
+[3.457810] (-) TimerEvent: {}
+[3.561458] (-) TimerEvent: {}
+[3.665044] (-) TimerEvent: {}
+[3.766597] (-) TimerEvent: {}
+[3.869776] (-) TimerEvent: {}
+[3.973248] (-) TimerEvent: {}
+[4.076646] (-) TimerEvent: {}
+[4.178091] (-) TimerEvent: {}
+[4.279625] (-) TimerEvent: {}
+[4.381125] (-) TimerEvent: {}
+[4.484560] (-) TimerEvent: {}
+[4.588029] (-) TimerEvent: {}
+[4.688591] (-) TimerEvent: {}
+[4.791561] (-) TimerEvent: {}
+[4.894535] (-) TimerEvent: {}
+[4.996357] (-) TimerEvent: {}
+[5.098639] (-) TimerEvent: {}
+[5.199725] (-) TimerEvent: {}
+[5.300703] (-) TimerEvent: {}
+[5.401919] (-) TimerEvent: {}
+[5.503850] (-) TimerEvent: {}
+[5.607195] (-) TimerEvent: {}
+[5.709669] (-) TimerEvent: {}
+[5.810841] (-) TimerEvent: {}
+[5.912298] (-) TimerEvent: {}
+[6.013648] (-) TimerEvent: {}
+[6.120251] (-) TimerEvent: {}
+[6.222686] (-) TimerEvent: {}
+[6.325370] (-) TimerEvent: {}
+[6.427315] (-) TimerEvent: {}
+[6.529894] (-) TimerEvent: {}
+[6.631265] (-) TimerEvent: {}
+[6.733725] (-) TimerEvent: {}
+[6.834980] (-) TimerEvent: {}
+[6.937073] (-) TimerEvent: {}
+[7.039064] (-) TimerEvent: {}
+[7.140407] (-) TimerEvent: {}
+[7.242364] (-) TimerEvent: {}
+[7.343355] (-) TimerEvent: {}
+[7.446308] (-) TimerEvent: {}
+[7.548749] (-) TimerEvent: {}
+[7.650094] (-) TimerEvent: {}
+[7.752539] (-) TimerEvent: {}
+[7.855249] (-) TimerEvent: {}
+[7.958674] (-) TimerEvent: {}
+[8.059644] (-) TimerEvent: {}
+[8.161323] (-) TimerEvent: {}
+[8.262836] (-) TimerEvent: {}
+[8.364050] (-) TimerEvent: {}
+[8.466167] (-) TimerEvent: {}
+[8.567634] (-) TimerEvent: {}
+[8.670255] (-) TimerEvent: {}
+[8.771059] (-) TimerEvent: {}
+[8.872751] (-) TimerEvent: {}
+[8.974683] (-) TimerEvent: {}
+[9.076369] (-) TimerEvent: {}
+[9.180180] (-) TimerEvent: {}
+[9.280672] (-) TimerEvent: {}
+[9.382226] (-) TimerEvent: {}
+[9.484257] (-) TimerEvent: {}
+[9.587366] (-) TimerEvent: {}
+[9.687855] (-) TimerEvent: {}
+[9.788828] (-) TimerEvent: {}
+[9.889578] (-) TimerEvent: {}
+[9.991241] (-) TimerEvent: {}
+[10.092875] (-) TimerEvent: {}
+[10.194561] (-) TimerEvent: {}
+[10.296672] (-) TimerEvent: {}
+[10.398667] (-) TimerEvent: {}
+[10.499977] (-) TimerEvent: {}
+[10.602038] (-) TimerEvent: {}
+[10.704588] (-) TimerEvent: {}
+[10.805570] (-) TimerEvent: {}
+[10.906905] (-) TimerEvent: {}
+[11.008566] (-) TimerEvent: {}
+[11.110174] (-) TimerEvent: {}
+[11.212802] (-) TimerEvent: {}
+[11.314207] (-) TimerEvent: {}
+[11.415334] (-) TimerEvent: {}
+[11.516371] (-) TimerEvent: {}
+[11.617658] (-) TimerEvent: {}
+[11.720634] (-) TimerEvent: {}
+[11.822272] (-) TimerEvent: {}
+[11.923877] (-) TimerEvent: {}
+[11.979590] (image_transfer) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX executable image_publisher\x1b[0m\n'}
+[12.024217] (-) TimerEvent: {}
+[12.124958] (-) TimerEvent: {}
+[12.227724] (-) TimerEvent: {}
+[12.332280] (-) TimerEvent: {}
+[12.433267] (-) TimerEvent: {}
+[12.534964] (-) TimerEvent: {}
+[12.637446] (-) TimerEvent: {}
+[12.740452] (-) TimerEvent: {}
+[12.841087] (-) TimerEvent: {}
+[12.941722] (-) TimerEvent: {}
+[13.043205] (-) TimerEvent: {}
+[13.143804] (-) TimerEvent: {}
+[13.245039] (-) TimerEvent: {}
+[13.346678] (-) TimerEvent: {}
+[13.447793] (-) TimerEvent: {}
+[13.549310] (-) TimerEvent: {}
+[13.630302] (image_transfer) StdoutLine: {'line': b'[ 50%] Built target image_publisher\n'}
+[13.649672] (-) TimerEvent: {}
+[13.693671] (image_transfer) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/image_subscriber.dir/src/image_subscriber.cpp.o\x1b[0m\n'}
+[13.753432] (-) TimerEvent: {}
+[13.854105] (-) TimerEvent: {}
+[13.956620] (-) TimerEvent: {}
+[14.059286] (-) TimerEvent: {}
+[14.161478] (-) TimerEvent: {}
+[14.263044] (-) TimerEvent: {}
+[14.366243] (-) TimerEvent: {}
+[14.467415] (-) TimerEvent: {}
+[14.568701] (-) TimerEvent: {}
+[14.670971] (-) TimerEvent: {}
+[14.771861] (-) TimerEvent: {}
+[14.873610] (-) TimerEvent: {}
+[14.974761] (-) TimerEvent: {}
+[15.075340] (-) TimerEvent: {}
+[15.176680] (-) TimerEvent: {}
+[15.277982] (-) TimerEvent: {}
+[15.378842] (-) TimerEvent: {}
+[15.480465] (-) TimerEvent: {}
+[15.581987] (-) TimerEvent: {}
+[15.682675] (-) TimerEvent: {}
+[15.784712] (-) TimerEvent: {}
+[15.887272] (-) TimerEvent: {}
+[15.988256] (-) TimerEvent: {}
+[16.089412] (-) TimerEvent: {}
+[16.191519] (-) TimerEvent: {}
+[16.293082] (-) TimerEvent: {}
+[16.395244] (-) TimerEvent: {}
+[16.497324] (-) TimerEvent: {}
+[16.598814] (-) TimerEvent: {}
+[16.700918] (-) TimerEvent: {}
+[16.801544] (-) TimerEvent: {}
+[16.903244] (-) TimerEvent: {}
+[17.004759] (-) TimerEvent: {}
+[17.105414] (-) TimerEvent: {}
+[17.206760] (-) TimerEvent: {}
+[17.308557] (-) TimerEvent: {}
+[17.411074] (-) TimerEvent: {}
+[17.512821] (-) TimerEvent: {}
+[17.615512] (-) TimerEvent: {}
+[17.716346] (-) TimerEvent: {}
+[17.818650] (-) TimerEvent: {}
+[17.920667] (-) TimerEvent: {}
+[18.024482] (-) TimerEvent: {}
+[18.125218] (-) TimerEvent: {}
+[18.226665] (-) TimerEvent: {}
+[18.328512] (-) TimerEvent: {}
+[18.429961] (-) TimerEvent: {}
+[18.531483] (-) TimerEvent: {}
+[18.633683] (-) TimerEvent: {}
+[18.735346] (-) TimerEvent: {}
+[18.836989] (-) TimerEvent: {}
+[18.937650] (-) TimerEvent: {}
+[19.038833] (-) TimerEvent: {}
+[19.139705] (-) TimerEvent: {}
+[19.241256] (-) TimerEvent: {}
+[19.342295] (-) TimerEvent: {}
+[19.442874] (-) TimerEvent: {}
+[19.544297] (-) TimerEvent: {}
+[19.646307] (-) TimerEvent: {}
+[19.747564] (-) TimerEvent: {}
+[19.848952] (-) TimerEvent: {}
+[19.949661] (-) TimerEvent: {}
+[20.051246] (-) TimerEvent: {}
+[20.152180] (-) TimerEvent: {}
+[20.253680] (-) TimerEvent: {}
+[20.355793] (-) TimerEvent: {}
+[20.456369] (-) TimerEvent: {}
+[20.557890] (-) TimerEvent: {}
+[20.659457] (-) TimerEvent: {}
+[20.760852] (-) TimerEvent: {}
+[20.862237] (-) TimerEvent: {}
+[20.963875] (-) TimerEvent: {}
+[21.065792] (-) TimerEvent: {}
+[21.169171] (-) TimerEvent: {}
+[21.270406] (-) TimerEvent: {}
+[21.372606] (-) TimerEvent: {}
+[21.474291] (-) TimerEvent: {}
+[21.575896] (-) TimerEvent: {}
+[21.677738] (-) TimerEvent: {}
+[21.780285] (-) TimerEvent: {}
+[21.884837] (-) TimerEvent: {}
+[21.986651] (-) TimerEvent: {}
+[22.088542] (-) TimerEvent: {}
+[22.190391] (-) TimerEvent: {}
+[22.295503] (-) TimerEvent: {}
+[22.396256] (-) TimerEvent: {}
+[22.496902] (-) TimerEvent: {}
+[22.598525] (-) TimerEvent: {}
+[22.700609] (-) TimerEvent: {}
+[22.801859] (-) TimerEvent: {}
+[22.904639] (-) TimerEvent: {}
+[23.005918] (-) TimerEvent: {}
+[23.106728] (-) TimerEvent: {}
+[23.208297] (-) TimerEvent: {}
+[23.311185] (-) TimerEvent: {}
+[23.413236] (-) TimerEvent: {}
+[23.514841] (-) TimerEvent: {}
+[23.618469] (-) TimerEvent: {}
+[23.719305] (-) TimerEvent: {}
+[23.821341] (-) TimerEvent: {}
+[23.922224] (-) TimerEvent: {}
+[24.024486] (-) TimerEvent: {}
+[24.128815] (-) TimerEvent: {}
+[24.231279] (-) TimerEvent: {}
+[24.331802] (-) TimerEvent: {}
+[24.432729] (-) TimerEvent: {}
+[24.534073] (-) TimerEvent: {}
+[24.635917] (-) TimerEvent: {}
+[24.737264] (-) TimerEvent: {}
+[24.838298] (-) TimerEvent: {}
+[24.940578] (-) TimerEvent: {}
+[25.042077] (-) TimerEvent: {}
+[25.144039] (-) TimerEvent: {}
+[25.245522] (-) TimerEvent: {}
+[25.346359] (-) TimerEvent: {}
+[25.447373] (-) TimerEvent: {}
+[25.548325] (-) TimerEvent: {}
+[25.652986] (-) TimerEvent: {}
+[25.753673] (-) TimerEvent: {}
+[25.854528] (-) TimerEvent: {}
+[25.957542] (-) TimerEvent: {}
+[26.058972] (-) TimerEvent: {}
+[26.159789] (-) TimerEvent: {}
+[26.261729] (-) TimerEvent: {}
+[26.362362] (-) TimerEvent: {}
+[26.463392] (-) TimerEvent: {}
+[26.565058] (-) TimerEvent: {}
+[26.665916] (-) TimerEvent: {}
+[26.767405] (-) TimerEvent: {}
+[26.868008] (-) TimerEvent: {}
+[26.969907] (-) TimerEvent: {}
+[27.072669] (-) TimerEvent: {}
+[27.126731] (image_transfer) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable image_subscriber\x1b[0m\n'}
+[27.173047] (-) TimerEvent: {}
+[27.273761] (-) TimerEvent: {}
+[27.375344] (-) TimerEvent: {}
+[27.477848] (-) TimerEvent: {}
+[27.579959] (-) TimerEvent: {}
+[27.681302] (-) TimerEvent: {}
+[27.784495] (-) TimerEvent: {}
+[27.885280] (-) TimerEvent: {}
+[27.986810] (-) TimerEvent: {}
+[28.088378] (-) TimerEvent: {}
+[28.189316] (-) TimerEvent: {}
+[28.290722] (-) TimerEvent: {}
+[28.392483] (-) TimerEvent: {}
+[28.494065] (-) TimerEvent: {}
+[28.595272] (-) TimerEvent: {}
+[28.689390] (image_transfer) StdoutLine: {'line': b'[100%] Built target image_subscriber\n'}
+[28.697186] (-) TimerEvent: {}
+[28.726508] (image_transfer) CommandEnded: {'returncode': 0}
+[28.730006] (image_transfer) JobProgress: {'identifier': 'image_transfer', 'progress': 'install'}
+[28.754748] (image_transfer) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ximeng/ros2_ws/build/image_transfer'], 'cwd': '/home/ximeng/ros2_ws/build/image_transfer', 'env': OrderedDict([('TERM_SESSION_ID', '67b4201b-4558-4678-8bd0-75373f7515fa'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ximeng'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ximeng'), ('DESKTOP_SESSION', 'ubuntu'), ('TERMINAL_EMULATOR', 'JetBrains-JediTerm'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('MANAGERPID', '1029'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1326'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '16016'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ximeng/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ximeng'), ('JOURNAL_STREAM', '8:21966'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ximeng'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ximeng-virtual-machine:@/tmp/.ICE-unix/1326,unix/ximeng-virtual-machine:/tmp/.ICE-unix/1326'), ('INVOCATION_ID', 'cddb32b3c36241ac96a02ef5f3e0b027'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.1FA7F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('FIG_TERM', '1'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ximeng/ros2_ws/install/my_first_package:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ximeng/ros2_ws/build/image_transfer'), ('PROCESS_LAUNCHED_BY_CW', '1'), ('INTELLIJ_TERMINAL_COMMAND_BLOCKS_REWORKED', '1'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('PROCESS_LAUNCHED_BY_Q', '1'), ('CMAKE_PREFIX_PATH', '/home/ximeng/ros2_ws/install/my_first_package:/opt/ros/humble')]), 'shell': False}
+[28.774904] (image_transfer) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[28.776021] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/lib/image_transfer/image_publisher\n'}
+[28.783812] (image_transfer) StdoutLine: {'line': b'-- Set runtime path of "/home/ximeng/ros2_ws/install/image_transfer/lib/image_transfer/image_publisher" to ""\n'}
+[28.784096] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/lib/image_transfer/image_subscriber\n'}
+[28.797391] (-) TimerEvent: {}
+[28.798786] (image_transfer) StdoutLine: {'line': b'-- Set runtime path of "/home/ximeng/ros2_ws/install/image_transfer/lib/image_transfer/image_subscriber" to ""\n'}
+[28.799330] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/ament_index/resource_index/package_run_dependencies/image_transfer\n'}
+[28.799539] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/ament_index/resource_index/parent_prefix_path/image_transfer\n'}
+[28.802289] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/environment/ament_prefix_path.sh\n'}
+[28.802460] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/environment/ament_prefix_path.dsv\n'}
+[28.802593] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/environment/path.sh\n'}
+[28.804451] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/environment/path.dsv\n'}
+[28.804626] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/local_setup.bash\n'}
+[28.804747] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/local_setup.sh\n'}
+[28.807204] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/local_setup.zsh\n'}
+[28.807397] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/local_setup.dsv\n'}
+[28.807534] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/package.dsv\n'}
+[28.809741] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/ament_index/resource_index/packages/image_transfer\n'}
+[28.810076] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/cmake/image_transferConfig.cmake\n'}
+[28.810268] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/cmake/image_transferConfig-version.cmake\n'}
+[28.812819] (image_transfer) StdoutLine: {'line': b'-- Installing: /home/ximeng/ros2_ws/install/image_transfer/share/image_transfer/package.xml\n'}
+[28.817253] (image_transfer) CommandEnded: {'returncode': 0}
+[28.869401] (image_transfer) JobEnded: {'identifier': 'image_transfer', 'rc': 0}
+[28.871506] (-) EventReactorShutdown: {}

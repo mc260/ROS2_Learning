@@ -1,0 +1,2 @@
+Invoking command in '/home/ximeng/ros2_ws/build/image_transfer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ximeng/ros2_ws/src/image_transfer -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/image_transfer
+Invoked command in '/home/ximeng/ros2_ws/build/image_transfer' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ximeng/ros2_ws/src/image_transfer -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/image_transfer

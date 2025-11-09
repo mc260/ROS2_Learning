@@ -1,0 +1,129 @@
+[0.000000] (-) TimerEvent: {}
+[0.000417] (image_transfer) JobQueued: {'identifier': 'image_transfer', 'dependencies': OrderedDict()}
+[0.000490] (my_first_C++package) JobQueued: {'identifier': 'my_first_C++package', 'dependencies': OrderedDict()}
+[0.000541] (my_first_package) JobQueued: {'identifier': 'my_first_package', 'dependencies': OrderedDict()}
+[0.000657] (image_transfer) JobStarted: {'identifier': 'image_transfer'}
+[0.033005] (my_first_C++package) JobStarted: {'identifier': 'my_first_C++package'}
+[0.046389] (image_transfer) JobProgress: {'identifier': 'image_transfer', 'progress': 'cmake'}
+[0.048436] (image_transfer) Command: {'cmd': ['/usr/bin/cmake', '/home/ximeng/ros2_ws/src/image_transfer', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/image_transfer'], 'cwd': '/home/ximeng/ros2_ws/build/image_transfer', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ximeng'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ximeng'), ('OLDPWD', '/home/ximeng/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1326'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ximeng'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ximeng'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ximeng-virtual-machine:@/tmp/.ICE-unix/1326,unix/ximeng-virtual-machine:/tmp/.ICE-unix/1326'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7c04cbc7_a96a_4e4f_91c0_90d91093f71e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.1FA7F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.176'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ximeng/ros2_ws/build/image_transfer'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.059751] (my_first_C++package) JobProgress: {'identifier': 'my_first_C++package', 'progress': 'cmake'}
+[0.075016] (my_first_C++package) Command: {'cmd': ['/usr/bin/cmake', '/home/ximeng/ros2_ws/src/my_first_C++package', '-DCMAKE_EXPORT_COMPILE_COMMANDS=ON', '-DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/my_first_C++package'], 'cwd': '/home/ximeng/ros2_ws/build/my_first_C++package', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ximeng'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ximeng'), ('OLDPWD', '/home/ximeng/ros2_ws/src'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1326'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ximeng'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ximeng'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ximeng-virtual-machine:@/tmp/.ICE-unix/1326,unix/ximeng-virtual-machine:/tmp/.ICE-unix/1326'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/7c04cbc7_a96a_4e4f_91c0_90d91093f71e'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.1FA7F3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.176'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/ximeng/ros2_ws/build/my_first_C++package'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=5408b689aa8db14fb9d8882869100ff2'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800')]), 'shell': False}
+[0.098665] (-) TimerEvent: {}
+[0.148989] (my_first_C++package) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.199773] (-) TimerEvent: {}
+[0.268462] (image_transfer) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.300026] (-) TimerEvent: {}
+[0.401358] (-) TimerEvent: {}
+[0.430892] (image_transfer) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.457087] (image_transfer) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.501570] (-) TimerEvent: {}
+[0.525998] (my_first_C++package) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.602932] (-) TimerEvent: {}
+[0.626996] (my_first_C++package) StderrLine: {'line': b"Error parsing '/home/ximeng/ros2_ws/src/my_first_C++package/package.xml':\n"}
+[0.675730] (image_transfer) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.682891] (image_transfer) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.684885] (image_transfer) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.687792] (image_transfer) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.695098] (image_transfer) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.703113] (-) TimerEvent: {}
+[0.787713] (my_first_C++package) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[0.788075] (my_first_C++package) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>\n'}
+[0.789161] (my_first_C++package) StderrLine: {'line': b'    main()\n'}
+[0.789332] (my_first_C++package) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main\n'}
+[0.791768] (my_first_C++package) StderrLine: {'line': b'    raise e\n'}
+[0.791991] (my_first_C++package) StderrLine: {'line': b'  File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main\n'}
+[0.792256] (my_first_C++package) StderrLine: {'line': b'    package = parse_package_string(\n'}
+[0.792376] (my_first_C++package) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 788, in parse_package_string\n'}
+[0.792504] (my_first_C++package) StderrLine: {'line': b'    pkg.validate(warnings=warnings)\n'}
+[0.792786] (my_first_C++package) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 330, in validate\n'}
+[0.797731] (my_first_C++package) StderrLine: {'line': b"    raise InvalidPackage('\\n'.join(errors), self.filename)\n"}
+[0.797911] (my_first_C++package) StderrLine: {'line': b"catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ximeng/ros2_ws/src/my_first_C++package/package.xml':\n"}
+[0.798028] (my_first_C++package) StderrLine: {'line': b'Package name "my_first_C++package" does not follow naming conventions\n'}
+[0.803747] (-) TimerEvent: {}
+[0.814401] (my_first_C++package) StderrLine: {'line': b'\x1b[31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):\n'}
+[0.815621] (my_first_C++package) StderrLine: {'line': b'  execute_process(/usr/bin/python3\n'}
+[0.816101] (my_first_C++package) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py\n'}
+[0.816451] (my_first_C++package) StderrLine: {'line': b'  /home/ximeng/ros2_ws/src/my_first_C++package/package.xml\n'}
+[0.817713] (my_first_C++package) StderrLine: {'line': b'  /home/ximeng/ros2_ws/build/my_first_C++package/ament_cmake_core/package.cmake)\n'}
+[0.818119] (my_first_C++package) StderrLine: {'line': b'  returned error code 1\n'}
+[0.818241] (my_first_C++package) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[0.818359] (my_first_C++package) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)\n'}
+[0.819289] (my_first_C++package) StderrLine: {'line': b'  /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)\n'}
+[0.819422] (my_first_C++package) StderrLine: {'line': b'  CMakeLists.txt:32 (ament_lint_auto_find_test_dependencies)\n'}
+[0.819538] (my_first_C++package) StderrLine: {'line': b'\n'}
+[0.821735] (my_first_C++package) StderrLine: {'line': b'\x1b[0m\n'}
+[0.822261] (my_first_C++package) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[0.822399] (my_first_C++package) StdoutLine: {'line': b'See also "/home/ximeng/ros2_ws/build/my_first_C++package/CMakeFiles/CMakeOutput.log".\n'}
+[0.831169] (my_first_C++package) CommandEnded: {'returncode': 1}
+[0.831756] (my_first_C++package) JobEnded: {'identifier': 'my_first_C++package', 'rc': 1}
+[0.904688] (-) TimerEvent: {}
+[0.951894] (image_transfer) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.961063] (image_transfer) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.961944] (image_transfer) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.963640] (image_transfer) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.972480] (image_transfer) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.005752] (-) TimerEvent: {}
+[1.106524] (-) TimerEvent: {}
+[1.208224] (-) TimerEvent: {}
+[1.309721] (-) TimerEvent: {}
+[1.337779] (image_transfer) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.411104] (-) TimerEvent: {}
+[1.512179] (-) TimerEvent: {}
+[1.563762] (image_transfer) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.612721] (-) TimerEvent: {}
+[1.714922] (-) TimerEvent: {}
+[1.786316] (image_transfer) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.803383] (image_transfer) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.815254] (-) TimerEvent: {}
+[1.831876] (image_transfer) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.876839] (image_transfer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.915537] (-) TimerEvent: {}
+[1.925286] (image_transfer) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.016240] (-) TimerEvent: {}
+[2.064073] (image_transfer) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.073862] (image_transfer) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.116652] (-) TimerEvent: {}
+[2.217473] (-) TimerEvent: {}
+[2.314322] (image_transfer) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[2.317799] (-) TimerEvent: {}
+[2.366719] (image_transfer) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[2.418138] (-) TimerEvent: {}
+[2.459083] (image_transfer) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.513623] (image_transfer) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.518822] (-) TimerEvent: {}
+[2.621804] (-) TimerEvent: {}
+[2.722485] (-) TimerEvent: {}
+[2.819677] (image_transfer) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.822882] (-) TimerEvent: {}
+[2.825089] (image_transfer) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.923171] (-) TimerEvent: {}
+[3.024904] (-) TimerEvent: {}
+[3.089842] (image_transfer) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.094970] (image_transfer) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.125176] (-) TimerEvent: {}
+[3.226718] (-) TimerEvent: {}
+[3.244191] (image_transfer) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[3.326985] (image_transfer) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[3.327207] (-) TimerEvent: {}
+[3.376990] (image_transfer) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:14 (find_package):\n'}
+[3.377298] (image_transfer) StderrLine: {'line': b'  By not providing "Findopencv4.cmake" in CMAKE_MODULE_PATH this project has\n'}
+[3.377462] (image_transfer) StderrLine: {'line': b'  asked CMake to find a package configuration file provided by "opencv4", but\n'}
+[3.377700] (image_transfer) StderrLine: {'line': b'  CMake did not find one.\n'}
+[3.377847] (image_transfer) StderrLine: {'line': b'\n'}
+[3.377991] (image_transfer) StderrLine: {'line': b'  Could not find a package configuration file provided by "opencv4" with any\n'}
+[3.378135] (image_transfer) StderrLine: {'line': b'  of the following names:\n'}
+[3.378277] (image_transfer) StderrLine: {'line': b'\n'}
+[3.378427] (image_transfer) StderrLine: {'line': b'    opencv4Config.cmake\n'}
+[3.378942] (image_transfer) StderrLine: {'line': b'    opencv4-config.cmake\n'}
+[3.379493] (image_transfer) StderrLine: {'line': b'\n'}
+[3.379673] (image_transfer) StderrLine: {'line': b'  Add the installation prefix of "opencv4" to CMAKE_PREFIX_PATH or set\n'}
+[3.379802] (image_transfer) StderrLine: {'line': b'  "opencv4_DIR" to a directory containing one of the above files.  If\n'}
+[3.379925] (image_transfer) StderrLine: {'line': b'  "opencv4" provides a separate development package or SDK, be sure it has\n'}
+[3.380048] (image_transfer) StderrLine: {'line': b'  been installed.\n'}
+[3.380171] (image_transfer) StderrLine: {'line': b'\n'}
+[3.380294] (image_transfer) StderrLine: {'line': b'\x1b[0m\n'}
+[3.380432] (image_transfer) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[3.380711] (image_transfer) StdoutLine: {'line': b'See also "/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/CMakeOutput.log".\n'}
+[3.394088] (image_transfer) JobEnded: {'identifier': 'image_transfer', 'rc': 'SIGINT'}
+[3.405168] (my_first_package) JobSkipped: {'identifier': 'my_first_package'}
+[3.406295] (-) EventReactorShutdown: {}

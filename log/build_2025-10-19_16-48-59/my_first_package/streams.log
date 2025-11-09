@@ -1,0 +1,37 @@
+[0.365s] Invoking command in '/home/ximeng/ros2_ws/src/my_first_package': PYTHONPATH=/home/ximeng/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_package build --build-base /home/ximeng/ros2_ws/build/my_first_package/build install --record /home/ximeng/ros2_ws/build/my_first_package/install.log --single-version-externally-managed install_data
+[0.510s] running egg_info
+[0.510s] creating ../../build/my_first_package/my_first_package.egg-info
+[0.510s] writing ../../build/my_first_package/my_first_package.egg-info/PKG-INFO
+[0.511s] writing dependency_links to ../../build/my_first_package/my_first_package.egg-info/dependency_links.txt
+[0.511s] writing entry points to ../../build/my_first_package/my_first_package.egg-info/entry_points.txt
+[0.511s] writing requirements to ../../build/my_first_package/my_first_package.egg-info/requires.txt
+[0.511s] writing top-level names to ../../build/my_first_package/my_first_package.egg-info/top_level.txt
+[0.511s] writing manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'
+[0.513s] reading manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'
+[0.513s] writing manifest file '../../build/my_first_package/my_first_package.egg-info/SOURCES.txt'
+[0.513s] running build
+[0.513s] running build_py
+[0.513s] creating /home/ximeng/ros2_ws/build/my_first_package/build
+[0.513s] creating /home/ximeng/ros2_ws/build/my_first_package/build/lib
+[0.513s] creating /home/ximeng/ros2_ws/build/my_first_package/build/lib/my_first_package
+[0.513s] copying my_first_package/simple_publisher.py -> /home/ximeng/ros2_ws/build/my_first_package/build/lib/my_first_package
+[0.513s] copying my_first_package/__init__.py -> /home/ximeng/ros2_ws/build/my_first_package/build/lib/my_first_package
+[0.513s] running install
+[0.513s] running install_lib
+[0.513s] creating /home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[0.513s] copying /home/ximeng/ros2_ws/build/my_first_package/build/lib/my_first_package/simple_publisher.py -> /home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[0.513s] copying /home/ximeng/ros2_ws/build/my_first_package/build/lib/my_first_package/__init__.py -> /home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package
+[0.514s] byte-compiling /home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/simple_publisher.py to simple_publisher.cpython-310.pyc
+[0.514s] byte-compiling /home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package/__init__.py to __init__.cpython-310.pyc
+[0.514s] running install_data
+[0.514s] creating /home/ximeng/ros2_ws/install/my_first_package/share/ament_index
+[0.514s] creating /home/ximeng/ros2_ws/install/my_first_package/share/ament_index/resource_index
+[0.514s] creating /home/ximeng/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages
+[0.514s] copying resource/my_first_package -> /home/ximeng/ros2_ws/install/my_first_package/share/ament_index/resource_index/packages
+[0.514s] copying package.xml -> /home/ximeng/ros2_ws/install/my_first_package/share/my_first_package
+[0.514s] running install_egg_info
+[0.515s] Copying ../../build/my_first_package/my_first_package.egg-info to /home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages/my_first_package-0.0.0-py3.10.egg-info
+[0.516s] running install_scripts
+[0.533s] Installing talker script to /home/ximeng/ros2_ws/install/my_first_package/lib/my_first_package
+[0.533s] writing list of installed files to '/home/ximeng/ros2_ws/build/my_first_package/install.log'
+[0.546s] Invoked command in '/home/ximeng/ros2_ws/src/my_first_package' returned '0': PYTHONPATH=/home/ximeng/ros2_ws/build/my_first_package/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ximeng/ros2_ws/install/my_first_package/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/my_first_package build --build-base /home/ximeng/ros2_ws/build/my_first_package/build install --record /home/ximeng/ros2_ws/build/my_first_package/install.log --single-version-externally-managed install_data

@@ -1,0 +1,32 @@
+[0.047s] Invoking command in '/home/ximeng/ros2_ws/build/my_first_C++package': /usr/bin/cmake /home/ximeng/ros2_ws/src/my_first_C++package -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/my_first_C++package
+[0.116s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.493s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.594s] Error parsing '/home/ximeng/ros2_ws/src/my_first_C++package/package.xml':
+[0.755s] Traceback (most recent call last):
+[0.755s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[0.756s]     main()
+[0.756s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[0.759s]     raise e
+[0.759s]   File "/opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[0.759s]     package = parse_package_string(
+[0.759s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 788, in parse_package_string
+[0.760s]     pkg.validate(warnings=warnings)
+[0.760s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 330, in validate
+[0.765s]     raise InvalidPackage('\n'.join(errors), self.filename)
+[0.765s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/ximeng/ros2_ws/src/my_first_C++package/package.xml':
+[0.765s] Package name "my_first_C++package" does not follow naming conventions
+[0.782s] [31mCMake Error at /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[0.783s]   execute_process(/usr/bin/python3
+[0.783s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[0.784s]   /home/ximeng/ros2_ws/src/my_first_C++package/package.xml
+[0.785s]   /home/ximeng/ros2_ws/build/my_first_C++package/ament_cmake_core/package.cmake)
+[0.785s]   returned error code 1
+[0.785s] Call Stack (most recent call first):
+[0.786s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.786s]   /opt/ros/humble/share/ament_lint_auto/cmake/ament_lint_auto_find_test_dependencies.cmake:31 (ament_package_xml)
+[0.786s]   CMakeLists.txt:32 (ament_lint_auto_find_test_dependencies)
+[0.787s] 
+[0.789s] [0m
+[0.789s] -- Configuring incomplete, errors occurred!
+[0.789s] See also "/home/ximeng/ros2_ws/build/my_first_C++package/CMakeFiles/CMakeOutput.log".
+[0.798s] Invoked command in '/home/ximeng/ros2_ws/build/my_first_C++package' returned '1': /usr/bin/cmake /home/ximeng/ros2_ws/src/my_first_C++package -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/my_first_C++package

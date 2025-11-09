@@ -1,0 +1,52 @@
+[0.049s] Invoking command in '/home/ximeng/ros2_ws/build/image_transfer': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ximeng/ros2_ws/src/image_transfer -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/image_transfer
+[0.268s] -- The C compiler identification is GNU 11.4.0
+[0.430s] -- The CXX compiler identification is GNU 11.4.0
+[0.457s] -- Detecting C compiler ABI info
+[0.675s] -- Detecting C compiler ABI info - done
+[0.682s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.684s] -- Detecting C compile features
+[0.687s] -- Detecting C compile features - done
+[0.695s] -- Detecting CXX compiler ABI info
+[0.951s] -- Detecting CXX compiler ABI info - done
+[0.961s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.961s] -- Detecting CXX compile features
+[0.963s] -- Detecting CXX compile features - done
+[0.972s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.337s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.563s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.786s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.803s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.831s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.876s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.925s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.064s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.073s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.314s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.366s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.459s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.513s] -- Looking for pthread.h
+[2.819s] -- Looking for pthread.h - found
+[2.825s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.089s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.094s] -- Found Threads: TRUE  
+[3.244s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.326s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[3.377s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[3.377s]   By not providing "Findopencv4.cmake" in CMAKE_MODULE_PATH this project has
+[3.377s]   asked CMake to find a package configuration file provided by "opencv4", but
+[3.377s]   CMake did not find one.
+[3.377s] 
+[3.377s]   Could not find a package configuration file provided by "opencv4" with any
+[3.378s]   of the following names:
+[3.378s] 
+[3.378s]     opencv4Config.cmake
+[3.379s]     opencv4-config.cmake
+[3.379s] 
+[3.379s]   Add the installation prefix of "opencv4" to CMAKE_PREFIX_PATH or set
+[3.379s]   "opencv4_DIR" to a directory containing one of the above files.  If
+[3.379s]   "opencv4" provides a separate development package or SDK, be sure it has
+[3.379s]   been installed.
+[3.380s] 
+[3.380s] [0m
+[3.380s] -- Configuring incomplete, errors occurred!
+[3.380s] See also "/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/CMakeOutput.log".

@@ -1,0 +1,11 @@
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/uninstall.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/image_transfer_uninstall.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/image_publisher.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/image_subscriber.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/test.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/edit_cache.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/rebuild_cache.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/list_install_components.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/install.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/install/local.dir
+/home/ximeng/ros2_ws/build/image_transfer/CMakeFiles/install/strip.dir

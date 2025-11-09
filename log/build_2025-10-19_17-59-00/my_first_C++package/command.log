@@ -1,0 +1,2 @@
+Invoking command in '/home/ximeng/ros2_ws/build/my_first_C++package': /usr/bin/cmake /home/ximeng/ros2_ws/src/my_first_C++package -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/my_first_C++package
+Invoked command in '/home/ximeng/ros2_ws/build/my_first_C++package' returned '1': /usr/bin/cmake /home/ximeng/ros2_ws/src/my_first_C++package -DCMAKE_INSTALL_PREFIX=/home/ximeng/ros2_ws/install/my_first_C++package
